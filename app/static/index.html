@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RoboMunch Art Studio</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="phone">
+      <header class="brand">
+        <div>
+          <span class="brand-main">ROBO</span>
+          <span class="brand-sub">MUNCH</span>
+        </div>
+        <div class="avatar">
+          <img src="/static/assets/image30.png" alt="RoboMunch logo" />
+        </div>
+      </header>
+
+      <section class="studio">
+        <h1>Art Studio</h1>
+        <div class="image-output" id="imageOutput">
+          <span>Your painting will appear here.</span>
+        </div>
+
+        <form class="prompt-box" id="paintForm">
+          <textarea id="promptInput" rows="1" placeholder="Type your prompt here."></textarea>
+          <button class="round-button" type="submit" title="Paint" aria-label="Paint">
+            <img src="/static/assets/paint.png" alt="" />
+          </button>
+        </form>
+      </section>
+
+      <section class="chat">
+        <h2>Chat Studio</h2>
+        <div class="chat-output" id="chatOutput"></div>
+
+        <div class="chat-row">
+          <button class="voice-button" id="voiceButton" type="button" title="Voice input" aria-label="Voice input">
+            <img src="/static/assets/mic.png" alt="" />
+          </button>
+          <form class="message-box" id="chatForm">
+            <textarea id="chatInput" rows="1" placeholder="Type your message here."></textarea>
+            <button class="send-button" type="submit" title="Send" aria-label="Send">
+              <img src="/static/assets/send.png" alt="" />
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
